@@ -24,3 +24,17 @@ User-agent: Diffbot
 User-agent: Omgilibot
 User-agent: ImagesiftBot
 Disallow: /
+
+# KI-Suche und KI-Assistenten, die Seiten auf Zuruf lesen: nicht erlaubt
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: MistralAI-User
+User-agent: DuckAssistBot
+User-agent: meta-webindexer
+User-agent: meta-externalfetcher
+User-agent: YouBot
+Disallow: /
